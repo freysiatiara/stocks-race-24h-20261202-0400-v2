@@ -131,7 +131,7 @@ class Bot:
             "side": "buy",
             "client_id": self.next_client_id(),
             "symbol": sym,
-            "notional_quote_units": amt,
+            "notional_quote_units": str(amt),
             "max_slippage_bps": MAX_SLIPPAGE_BPS,
         }
 
@@ -143,7 +143,7 @@ class Bot:
             "side": "sell",
             "client_id": self.next_client_id(),
             "symbol": sym,
-            "qty": qty,
+            "qty": str(qty),
             "max_slippage_bps": MAX_SLIPPAGE_BPS,
         }
 
